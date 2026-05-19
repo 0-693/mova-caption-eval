@@ -1,0 +1,16 @@
+# 数据集配置 - 控制评测使用的数据集
+#
+# 方式一：select 快捷选择（推荐）
+#   single  - 仅 single_speaker
+#   multi   - 仅 multi_speaker
+#   both    - single_speaker + multi_speaker
+select: multi
+#
+# 方式二：files 显式指定（若设置则覆盖 select）
+# 路径相对于 data_dir，或使用绝对路径
+# files:
+#   - single_speaker.jsonl
+#   - multi_speaker.jsonl
+#
+# 数据目录（默认 new-data，相对于项目根）
+data_dir: new-data

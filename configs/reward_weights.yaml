@@ -1,0 +1,8 @@
+# 兼容旧版 reward_weights 格式
+weights:
+  event_recall: 1.0
+  talk: 1.0
+  semantic_repetition: 1.0
+  cpper: 1.0
+  redundancy: 1.0
+  cpper_wer: 1.0

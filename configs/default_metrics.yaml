@@ -1,0 +1,11 @@
+# 默认启用的评测指标及权重
+metrics:
+  - name: event_recall
+    weight: 1.0
+    enabled: true
+  - name: redundancy
+    weight: 1.0
+    enabled: true
+  - name: cpper_wer
+    weight: 1.0
+    enabled: true

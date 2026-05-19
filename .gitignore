@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 评估输出目录（通常不同步到远程）
+eval-output/
+
+# 模型列表等可能为本地生成的文件（按需取消注释）
+# model_list.jsonl
+# model_list2.jsonl
+
+# IDE / 编辑器
+.sii/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

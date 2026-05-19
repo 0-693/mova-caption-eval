@@ -1,0 +1,5 @@
+aiohttp>=3.8.0
+tqdm>=4.60.0
+pyyaml>=5.4.0
+pypinyin>=0.50.0
+python-Levenshtein>=0.12.0
